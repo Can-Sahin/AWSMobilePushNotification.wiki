@@ -35,4 +35,4 @@ var result = await publishRequest.SendAsync();
 await PNLogger.LogAsync(result);
 ```
 
-[API Reference]: <API-Reference.md>
+[API Reference]: <API-Reference>
