@@ -75,7 +75,7 @@ Property | Required | Type | Description
 *Tags* | optional | List<[PNAttributedTag]> | Tags to assign to this subscriber
 
 
-## UnRegisterSubscriberRequest
+## SwitchSubscriberRequest
 
 Switch a `Subscriber` with a new one. `Subscriber` is represented with UserId,Token tuple. If either of these changes it will create another `Subscriber`. If this is not intended or another UserId,Token pair should represent the same `Subscriber` this is the request to make. 
 
@@ -412,7 +412,7 @@ Case: UserNotFound, OverrideExistingTagType, SubscriberNotFound, TagNotFound, Pl
 [PublishToTagResult]: <#publishtotagresult>
 [PublishToSNSTopicTagResult]: <#publishtosnstopictagresult>
 [PublishToIterativeTagResult]: <#publishtoiterativetagresult>
-[CreateApplicationTablesRequest.TableProperty]: <#createApplicationTablesRequest.tableProperty>
+[CreateApplicationTablesRequest.TableProperty]: <#createapplicationtablesrequest.tableproperty>
 [PNTag]: <#pntag>
 [PNAttributedTag]: <#pnattributedtag>
 [NotificationPayload]: <#notificationpayload>
