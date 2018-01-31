@@ -77,7 +77,7 @@ Property | Required | Type | Description
 
 ## UnRegisterSubscriberRequest
 
-Switch a `Subscriber` with a new one. `Subscriber` is represented with UserId,Token tuple. If either of these changes it will create another `Subscriber`. If this is not intended or another UserId,Token pair should represent the same `Subscriber` this the request to make. 
+Switch a `Subscriber` with a new one. `Subscriber` is represented with UserId,Token tuple. If either of these changes it will create another `Subscriber`. If this is not intended or another UserId,Token pair should represent the same `Subscriber` this is the request to make. 
 
 Property | Required | Type | Description
 --- | --- | --- | ---
