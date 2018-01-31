@@ -296,7 +296,7 @@ Property | Type | Description
 
 ## Misc public classes
 
-### CreateApplicationTablesRequest.TableProperty
+### TableProperty
 
 Defines properties for a DynamoDB table to create
 
@@ -412,7 +412,7 @@ Case: UserNotFound, OverrideExistingTagType, SubscriberNotFound, TagNotFound, Pl
 [PublishToTagResult]: <#publishtotagresult>
 [PublishToSNSTopicTagResult]: <#publishtosnstopictagresult>
 [PublishToIterativeTagResult]: <#publishtoiterativetagresult>
-[CreateApplicationTablesRequest.TableProperty]: <#createapplicationtablesrequest.tableproperty>
+[CreateApplicationTablesRequest.TableProperty]: <#tableproperty>
 [PNTag]: <#pntag>
 [PNAttributedTag]: <#pnattributedtag>
 [NotificationPayload]: <#notificationpayload>
