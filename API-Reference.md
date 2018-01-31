@@ -4,7 +4,7 @@ AWSMobilePushNotification publicly exposes only 'request' clients and 'results' 
 Table of Contents:
 
 - Creating Required DynamoDB Tables
-    - [CreateApplicationTablesRequest](#CreateApplicationTablesRequest)
+    - [CreateApplicationTablesRequest](#createapplicationtablesrequest)
 - Registration
     - [RegisterSubscriberRequest](#RegisterSubscriberRequest)
     - [SwitchSubscriberRequest](#SwitchSubscriberRequest)
